@@ -1,1 +1,1 @@
-{"version": "0.3.0", "patch_url": "https://ammarusk.github.io/root-updates/patch_0.3.0.pck", "file_size": 2407392, "sha256": "7f0b66b1379b57cacc4be2ba805370703ee52dd7e64ab365344bfac39ee2b876", "minimum_base_version": "0.1.0", "release_notes": "Chapter 03 Survival Core"}
+{"version": "0.3.1", "patch_url": "https://ammarusk.github.io/root-updates/patch_0.3.1.pck", "file_size": 2419232, "sha256": "f22b3bd2542dc3674683373335289e6cc18db885ba9a4a8fac9c4662e5bc19a8", "minimum_base_version": "0.1.0", "release_notes": "Customizable controls layout"}
